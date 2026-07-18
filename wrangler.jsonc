@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cyber-project",
+  "compatibility_date": "2026-07-18",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "Login"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
